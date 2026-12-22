@@ -1,6 +1,6 @@
 # LoggerAI server agent
 
-A small program that shows you what your Linux servers are doing, in [LoggerAI](https://loggerai.uk): CPU, memory, disks, network, the busiest processes and, if you allow it, Docker containers and their logs. It's one file with nothing else to install. It can also watch nginx and MySQL.
+A small program that shows you what your Linux servers are doing, in [LoggerAI](https://loggerai.dev): CPU, memory, disks, network, the busiest processes and, if you allow it, Docker containers and their logs. It's one file with nothing else to install. It can also watch nginx and MySQL.
 
 ## Install
 
