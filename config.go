@@ -12,7 +12,7 @@ import (
 
 const (
 	defaultConfig   = "/etc/loggerai/agent.conf"
-	defaultEndpoint = "https://loggerapp.ehigiator.com/api/v1/ingest/batch"
+	defaultEndpoint = "https://ingest.loggerai.dev/api/v1/ingest/batch"
 )
 
 type Config struct {
